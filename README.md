@@ -1,20 +1,53 @@
-<<<<<<< HEAD
-# Flutter_Login_UI
-=======
-# login
+# Flutter Login UI
 
-A new Flutter project.
+A modern, clean, and beautiful login user interface built with Flutter. This project demonstrates best practices for creating an engaging authentication screen with smooth animations and a polished design.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+- **Elegant UI Design:** Clean and modern user interface with a focus on aesthetics.
+- **Smooth Animations:** Subtle animations for a more dynamic user experience.
+- **Responsive Layout:** Adapts gracefully to different screen sizes.
+- **Custom Styling:** Beautiful custom fonts, colors, and vector imagery.
+- **Cross-Platform:** Built with Flutter, ready to run on iOS, Android, and Web.
 
-A few resources to get you started if this is your first Flutter project:
+## 📸 Preview
+!(https://github.com/user-attachments/assets/736a6ed1-a0b8-42ad-b337-e7bdb83fbd01)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Built With
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> e0a72fa (Initial commit: First version of Flutter Login UI)
+- [Flutter](https://flutter.dev/) - Google's UI toolkit for building natively compiled applications.
+- [Dart](https://dart.dev/) - The programming language used by Flutter.
+
+## 📁 Project Structure
+lib/
+└── main.dart # The main entry point of the application
+assets/
+└── images/ # Contains all static images (e.g., logos)
+└── fonts/ # Contains custom fonts used in the project
+
+### Prerequisites
+
+- **Flutter SDK:** Make sure you have Flutter installed on your machine. If not, follow the [official installation guide](https://flutter.dev/docs/get-started/install).
+- **IDE:** Android Studio, IntelliJ IDEA, or Visual Studio Code with the Flutter plugin.
+- **Emulator/Device:** A running emulator or a connected physical device.
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/HamKhan12/Flutter_Login_UI.git
+
+2. **Navigate to the project directory**
+
+      bash
+      cd Flutter_Login_UI
+   
+3. **Install dependencies**
+
+      bash
+      flutter pub get
+   
+4. **Run the application**
+
+      bash
+      flutter run
